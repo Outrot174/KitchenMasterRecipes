@@ -1,11 +1,17 @@
 {
-  "version": 149,
-  "updatedAt": "2026-12-20T21:03:52Z",
-  "totalRecipes": 13409,
+  "version": 151,
+  "updatedAt": "2026-12-21T03:47:13Z",
+  "totalRecipes": 12902,
   "recipeCount": 600,
   "feedUrl": "https://raw.githubusercontent.com/Outrot174/KitchenMasterRecipes/main/data/recipes_feed.json",
-  "sha256": "e56a974b4bc6b7c280a84d406b305eb91d78461892284ed9d4c4b80b6d5f2b16",
+  "sha256": "76afbb8391bfd0b6bcabc4f1a8b7b75c909528de2258ce8fdc7b50cec1e8b1a9",
   "chunks": [
+    {
+      "date": "2026-12-21",
+      "url": "https://raw.githubusercontent.com/Outrot174/KitchenMasterRecipes/main/data/daily/2026-12-21.json",
+      "sha256": "4e78f8fc9b2053618c211046a6128a0a6fe7fa2782d6eed42ba20598a070befe",
+      "count": 507
+    },
     {
       "date": "2026-12-20",
       "url": "https://raw.githubusercontent.com/Outrot174/KitchenMasterRecipes/main/data/daily/2026-12-20.json",
@@ -82,12 +88,6 @@
       "date": "2026-12-08",
       "url": "https://raw.githubusercontent.com/Outrot174/KitchenMasterRecipes/main/data/daily/2026-12-08.json",
       "sha256": "b57ed70309e65d1742077685a887365e35e62bc61561c9c8a34b3ae5a30fcbfd",
-      "count": 1014
-    },
-    {
-      "date": "2026-12-07",
-      "url": "https://raw.githubusercontent.com/Outrot174/KitchenMasterRecipes/main/data/daily/2026-12-07.json",
-      "sha256": "f2e22086694807e3a72843213c6c0467698b311e3ed5778051548ef8c7bca329",
       "count": 1014
     }
   ]
